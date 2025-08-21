@@ -5,4 +5,4 @@ suojausta vihamielistä käyttäjää ajatellen. Seuraavassa kuvassa on periaate
 
 ![tuotantoympäristön periaatekaavio](https://github.com/EelisTiitinen/Django-Debian/blob/main/docs/pictures/periaatekaavio.png)
 
-**NGINX** on web-palvelu, joka toimii edustapalvelimena ja näkyy sekä internet-käyttäjille, että lähiverkon ja langattoman verkon käyttäjille. Django-sovelluksen tietokanta on **PostgreSQL**-tietokantapalvelu, jossa säilytetään sovelluksen muuttuvia tietoja. **Gunicorn** on web-palvelu, joka luo WebSocket-yhteyden Django-sovellukseen.
+**NGINX** on web-palvelu, joka toimii edustapalvelimena ja näkyy sekä internet-käyttäjille, että lähiverkon ja langattoman verkon käyttäjille. Django-sovelluksen tietokanta on **PostgreSQL**-tietokantapalvelu, jossa säilytetään sovelluksen muuttuvia tietoja. **Gunicorn** on web-palvelu, joka luo WebSocket-yhteyden Django-sovellukseen. Käyttä
